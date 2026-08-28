@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>モーダル風ウィンドウ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="container">
+        <h1>モーダル風ウィンドウ</h1>
+
+        <button @click="isOpen = true">
+            ウィンドウを開く
+        </button>
+    </div>
+
+    <div
+     v-show="isOpen"
+     class="modal"
+     @click.self="isOpen = false"
+    >
+        <div class="modal-content">
+            <h2>お知らせ</h2>
+
+            <p>
+                これはモーダル風ウィンドウです。
+            </p>
+
+            <button @click="isOpen = false">
+                閉じる
+            </button>
+        </div>
+    </div>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

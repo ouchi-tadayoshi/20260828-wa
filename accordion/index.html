@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>FAQアコーディオン</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="container">
+        <h1>よくある質問</h1>
+
+        <div class="faq">
+            <div class="item">
+                <button
+                 @click="openFaq = openFaq === 1 ? 0 : 1"
+                 :class="{ open: openFaq === 1 }"
+                >
+                    Vue.jsとは何ですか？
+                </button>
+
+                <p v-show="openFaq === 1">
+                    WebページのUIを構築するためのJavaScriptフレームワークです。
+                </p>
+            </div>
+
+            <div class="item">
+                <button
+                 @click="openFaq = openFaq === 2 ? 0 : 2"
+                 :class="{ open: openFaq === 2 }"
+                >
+                    Vue.jsは何に使いますか？
+                </button>
+
+                <p v-show="openFaq === 2">
+                    データに応じて画面を更新するような、インタラクティブなWebページを作るために使います。
+                </p>
+            </div>
+
+            <div class="item">
+                <button
+                 @click="openFaq = openFaq === 3 ? 0 : 3"
+                 :class="{ open: openFaq === 3 }"
+                >
+                    Vue.jsの特徴は何ですか？
+                </button>
+
+                <p v-show="openFaq === 3">
+                    データの変更を画面に自動的に反映できるリアクティブな仕組みを持っていることです。
+                </p>
+            </div>
+        </div>
+    </div>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

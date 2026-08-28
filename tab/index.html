@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>タブ切り替え</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="container">
+        <h1>タブ切り替え</h1>
+
+        <div class="tabs">
+            <button 
+             @click="activeTab = 'html'"
+             :class="{ active: activeTab === 'html'}"
+            >
+             HTML
+            </button>
+
+            <button 
+             @click="activeTab = 'css'"
+             :class="{ active: activeTab === 'css'}"
+            >
+             CSS
+            </button>
+
+            <button 
+             @click="activeTab = 'javascript'"
+             :class="{ active: activeTab === 'javascript'}"
+            >
+             JavaScript
+            </button>
+        </div>
+
+        <div class="content">
+            <div v-show="activeTab === 'html'">
+                <h2>HTML</h2>
+                <p>webページの構造を作るための言語です。</p>
+            </div>
+
+            <div v-show="activeTab === 'css'">
+                <h2>CSS</h2>
+                <p>webページの見た目を設定するための言語です。</p>
+            </div>
+
+            <div v-show="activeTab === 'javascript'">
+                <h2>JavaScript</h2>
+                <p>webページに動きや処理を追加するためのプログラミング言語です。</p>
+            </div>
+        </div>
+    </div>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ボタンで表示切替</title>
+</head>
+<body>
+  <div id="app">
+    <button @click="isOpen = !isOpen">
+        切り替え
+    </button>
+
+    <p v-show="isOpen">
+        メニューが開いています
+    </p>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

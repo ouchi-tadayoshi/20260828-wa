@@ -1,0 +1,55 @@
+@charset "utf-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #f2f2f2;
+}
+
+.container {
+    width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #fff;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 30px;
+    font-size: 24px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgb(0 0 0 / 50%);
+}
+
+.modal-content {
+    width: 400px;
+    padding: 30px;
+    background: #fff;
+    text-align: center;
+}
+
+.modal-content h2 {
+    margin: 0 0 20px;
+}
+
+.modal-content p {
+    margin: 0 0 20px;
+}
